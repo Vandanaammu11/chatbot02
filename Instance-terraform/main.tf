@@ -31,7 +31,7 @@ resource "aws_security_group" "Jenkins-sg" {
 
 
 resource "aws_instance" "web" {
-  ami                    = "aami-019715e0d74f695be"  #change your ami value according to your aws instance
+  ami                    = "ami-019715e0d74f695be"  #change your ami value according to your aws instance
   instance_type          = "t2.xlarge"
   key_name               = "chatboxPPK"
   vpc_security_group_ids = [aws_security_group.Jenkins-sg.id]
